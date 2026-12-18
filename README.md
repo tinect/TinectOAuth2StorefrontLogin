@@ -1,5 +1,15 @@
 # TinectOAuth2StorefrontLogin
 
+> [!WARNING]
+> **This plugin is discontinued and gets no further updates.**
+> Please use [Customer login: passkeys, social login & 2FA](https://github.com/tinect/TinectStorefrontLoginMethods) (`tinect/storefront-login-methods`)
+> instead. It contains everything of this plugin, plus passkeys and two-factor authentication for customers.
+> The new plugin requires Shopware 6.7.10 or higher.
+>
+> Switching keeps your data: when the new plugin is activated, it copies the clients with their configuration, the linked customer accounts and the privileges of admin roles
+> once, without changing or deleting anything of this plugin. See
+> [Switching from the single plugins](https://github.com/tinect/TinectStorefrontLoginMethods#-switching-from-the-single-plugins).
+
 Adds OAuth2 / OpenID Connect login to the Shopware 6 storefront.
 Customers can sign in with GitHub, Microsoft Entra ID, Google, or any OpenID Connect provider, and can connect or disconnect providers from their account profile.
 
