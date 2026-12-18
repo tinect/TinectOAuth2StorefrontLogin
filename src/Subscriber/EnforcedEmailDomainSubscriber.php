@@ -26,7 +26,8 @@ final readonly class EnforcedEmailDomainSubscriber implements EventSubscriberInt
     private const REDIRECT_ROUTES = [
         'frontend.account.login' => ['username'],
         'frontend.account.register.save' => ['email'],
-        'frontend.account.recover.request' => ['email'],
+        // the recovery form sends email[email]
+        'frontend.account.recover.request' => ['email', 'email'],
     ];
 
     public function __construct(
